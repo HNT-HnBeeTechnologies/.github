@@ -1,4 +1,4 @@
-# HNT — HnBee Technologies (Hyper Next Technologies)
+# HNT — Hyper Next Technologies
 
 **HNT (HnBee Technologies / Hyper Next Technologies)** là phân nhánh công nghệ & hạ tầng phần mềm trực thuộc **[HNG — Hyper Next Generation Group](https://hng-hypernextgenerationgroup.vercel.app/)**, chuyên nghiên cứu, thiết kế kiến trúc hệ thống và phát triển các sản phẩm phần mềm đa nền tảng.
 
