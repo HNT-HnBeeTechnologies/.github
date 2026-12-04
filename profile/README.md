@@ -1,6 +1,6 @@
 # HNT — Hyper Next Technologies
 
-**HNT - HnBee Technologies** là phân nhánh công nghệ & hạ tầng phần mềm trực thuộc **[HNG — Hyper Next Generation Group](https://hng-hypernextgenerationgroup.vercel.app/)**, chuyên nghiên cứu, thiết kế kiến trúc hệ thống và phát triển các sản phẩm phần mềm đa nền tảng.
+**HNT-HyperNextTechnologies** là phân nhánh công nghệ & hạ tầng phần mềm trực thuộc **[HNG — Hyper Next Generation Group](https://hng-hypernextgenerationgroup.vercel.app/)**, chuyên nghiên cứu, thiết kế kiến trúc hệ thống và phát triển các sản phẩm phần mềm đa nền tảng.
 
 - 🌐 **HNT Ecosystem Hub:** [https://hnt-ecosystem-hub.vercel.app/](https://hnt-ecosystem-hub.vercel.app/)
 - 🏢 **HNG — Hyper Next Generation Group:** [https://hng-hypernextgenerationgroup.vercel.app/](https://hng-hypernextgenerationgroup.vercel.app/)
@@ -35,9 +35,9 @@
 
 ## Hệ Sinh Thái HNG, Tác Giả & Bản Quyền (HNG Ecosystem & License)
 
-**HNT - HnBee Technologies** là phân nhánh công nghệ thuộc hệ sinh thái [HNG — Hyper Next Generation Group](https://hng-hypernextgenerationgroup.vercel.app/):
+**HNT-HyperNextTechnologies** là phân nhánh công nghệ thuộc hệ sinh thái [HNG — Hyper Next Generation Group](https://hng-hypernextgenerationgroup.vercel.app/):
 
-- **Tổ chức & Tập đoàn:** **HNT - HnBee Technologies** ([HNT Ecosystem Hub](https://hnt-ecosystem-hub.vercel.app/)) trực thuộc **[HNG (Hyper Next Generation Group)](https://hng-hypernextgenerationgroup.vercel.app/)**
+- **Tổ chức & Tập đoàn:** **HNT-HyperNextTechnologies** ([HNT Ecosystem Hub](https://hnt-ecosystem-hub.vercel.app/)) trực thuộc **[HNG (Hyper Next Generation Group)](https://hng-hypernextgenerationgroup.vercel.app/)**
 - **Tác giả:** Nguyễn Ngọc Hà Nguyên — `@_hnguynbee.hng_` (GitHub: [HnguynbeeIT](https://github.com/HnguynbeeIT)) • [Portfolio](https://hanguynbeeit-portfolio.vercel.app/)
 - **Liên hệ:** `hnguynbee.hng@gmail.com` • `hnbeestudio@gmail.com`
-- **Bản quyền:** MIT License © 2026 Nguyễn Ngọc Hà Nguyên — HNT - HnBee Technologies, [HNG (Hyper Next Generation Group)](https://hng-hypernextgenerationgroup.vercel.app/).
+- **Bản quyền:** MIT License © 2026 Nguyễn Ngọc Hà Nguyên — HNT-HyperNextTechnologies, [HNG (Hyper Next Generation Group)](https://hng-hypernextgenerationgroup.vercel.app/).
